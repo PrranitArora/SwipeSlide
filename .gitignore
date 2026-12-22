@@ -1,0 +1,11 @@
+# Built program
+*.exe
+*.pdb
+
+# Test output
+*.log
+*.png
+
+# Editor and tool settings
+.vs/
+.vscode/
